@@ -18,6 +18,3 @@ switch(systemLanguage){
       default:
         console.log('Язык не поддерживается');
 }
-let newSystem = '045';
-console.log(newSystem === 045);
-//nrvrt br inside 
