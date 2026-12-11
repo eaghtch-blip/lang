@@ -10,5 +10,6 @@ function sortArray(array){
       }
     }
   }
+  return array;
 }
 console.log(sortArray(arr));
